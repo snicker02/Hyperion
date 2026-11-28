@@ -143,3 +143,7 @@ For program to save as mp4 you must add FFMPEG to system path. You only have to 
 
 
 Program created by Brad Stefanov with assistance from Gemini and Claude
+
+## License
+
+MIT — see [LICENSE](LICENSE).
